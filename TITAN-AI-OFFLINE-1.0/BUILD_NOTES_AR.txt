@@ -1,0 +1,6 @@
+TITAN 2.2 BUILD REPAIR
+1) Push the extracted project contents to GitHub (including .github/workflows/android-build.yml).
+2) Run Actions > TITAN Android Build.
+3) The workflow checks out pinned llama.cpp and all submodules before invoking Gradle.
+4) Download the artifact titan-android-apks if build succeeds.
+This source archive still requires CI validation. It is not a verified APK.
